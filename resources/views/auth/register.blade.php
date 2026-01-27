@@ -17,12 +17,10 @@
         display: none;
     }
 
-    input[type="password"]::-webkit-credentials-auto-fill-button,
-    input[type="password"]::-webkit-textfield-decoration-container {
+    input[type="password"]::-webkit-credentials-auto-fill-button {
         display: none !important;
-        visibility: hidden;
-        pointer-events: none;
     }
+
 
     </style>
 </head>
@@ -242,8 +240,8 @@
             </button>
 
             <p class="text-sm text-center text-gray-500 mt-6">
-                Belum memiliki akun?
-                <a href="#" class="font-medium text-black">Daftar disini</a>
+                Sudah memiliki akun?
+                <a href="{{ route(name: 'login') }}" class="font-medium text-black">Login disini</a>
             </p>
 
         </div>

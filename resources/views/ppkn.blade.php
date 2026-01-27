@@ -153,47 +153,80 @@
         Mata Pelajaran PKN untuk Membentuk Karakter Bangsa
     </h3>
 
-    <div class="grid md:grid-cols-3 gap-6">
+    <!-- SLIDER CONTAINER -->
+    <div class="flex gap-6 overflow-x-auto pt-6 pb-6 scroll-smooth snap-x snap-mandatory">
+
         <!-- CARD PANCASILA -->
-        <div class="relative overflow-hidden h-96 bg-amber-800">
+        <div class="relative min-w-[280px] md:min-w-[320px] h-96 snap-start 
+                    overflow-hidden rounded-xl bg-amber-800 
+                    transform transition-all duration-300 ease-out 
+                    hover:-translate-y-3 hover:shadow-2xl">
             <img src="{{ asset('images/pancasila.jpg') }}" 
-                 alt="Pancasila" 
                  class="w-full h-full object-cover">
             <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end p-6">
                 <div class="text-white">
                     <h4 class="font-bold text-xl mb-1">Pancasila</h4>
-                    <p class="text-sm opacity-90">Memahami nilai-nilai dasar Pancasila sebagai fondasi kehidupan berbangsa yang menjunjung tinggi persatuan, keadilan, dan kebhinekaan.</p>
+                    <p class="text-sm opacity-90">
+                        Memahami nilai dasar Pancasila sebagai fondasi kehidupan berbangsa.
+                    </p>
                 </div>
             </div>
         </div>
 
-        <!-- CARD KONSTITUSI -->
-        <div class="relative overflow-hidden h-96 bg-gray-900">
+        <!-- CARD UUD 1945 -->
+        <div class="relative min-w-[280px] md:min-w-[320px] h-96 snap-start 
+                    overflow-hidden rounded-xl bg-gray-900 
+                    transform transition-all duration-300 ease-out 
+                    hover:-translate-y-3 hover:shadow-2xl">
             <img src="{{ asset('images/konstitusi.jpg') }}" 
-                 alt="Konstitusi" 
                  class="w-full h-full object-cover">
             <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end p-6">
                 <div class="text-white">
-                    <h4 class="font-bold text-xl mb-1">Konstitusi</h4>
-                    <p class="text-sm opacity-90">Mempelajari UUD 1945 dan sistem hukum Indonesia untuk memahami hak serta kewajiban sebagai warga negara yang baik.</p>
+                    <h4 class="font-bold text-xl mb-1">UUD 1945</h4>
+                    <p class="text-sm opacity-90">
+                        Mempelajari konstitusi sebagai dasar hukum negara Indonesia.
+                    </p>
                 </div>
             </div>
         </div>
 
-        <!-- CARD BHINNEKA TUNGGAL IKA -->
-        <div class="relative overflow-hidden h-96 bg-red-800">
+        <!-- CARD BHINNEKA -->
+        <div class="relative min-w-[280px] md:min-w-[320px] h-96 snap-start 
+                    overflow-hidden rounded-xl bg-red-800 
+                    transform transition-all duration-300 ease-out 
+                    hover:-translate-y-3 hover:shadow-2xl">
             <img src="{{ asset('images/bhinneka.jpg') }}" 
-                 alt="Bhinneka Tunggal Ika" 
                  class="w-full h-full object-cover">
             <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end p-6">
                 <div class="text-white">
                     <h4 class="font-bold text-xl mb-1">Bhinneka Tunggal Ika</h4>
-                    <p class="text-sm opacity-90">Menghargai keberagaman suku, agama, dan budaya sebagai kekayaan bangsa yang memperkuat persatuan Indonesia.</p>
+                    <p class="text-sm opacity-90">
+                        Menghargai keberagaman sebagai kekuatan persatuan bangsa.
+                    </p>
                 </div>
             </div>
         </div>
+
+        <!-- CARD NKRI -->
+        <div class="relative min-w-[280px] md:min-w-[320px] h-96 snap-start 
+                    overflow-hidden rounded-xl bg-teal-800 
+                    transform transition-all duration-300 ease-out 
+                    hover:-translate-y-3 hover:shadow-2xl">
+            <img src="{{ asset('images/nkri.jpg') }}" 
+                 class="w-full h-full object-cover">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent flex items-end p-6">
+                <div class="text-white">
+                    <h4 class="font-bold text-xl mb-1">NKRI</h4>
+                    <p class="text-sm opacity-90">
+                        Menanamkan kesadaran pentingnya menjaga keutuhan negara.
+                    </p>
+                </div>
+            </div>
+        </div>
+
     </div>
 </section>
+
 
 <!-- ================= WHY ================= -->
 <section class="max-w-7xl mx-auto px-6 py-20">
@@ -279,32 +312,32 @@
             </h3>
         </div>
 
-        <div class="grid md:grid-cols-5 gap-4">
-            <div class="bg-white p-8 text-center">
+        <div class="grid grid-cols-1 md:grid-cols-6 gap-4">
+            <div class="bg-white p-8 text-center md:col-span-2">
                 <div class="w-12 h-12 bg-gray-900 text-white rounded-full flex items-center justify-center mx-auto mb-4 text-xl font-bold">1</div>
                 <h4 class="font-semibold mb-2">Daftar atau Masuk</h4>
                 <p class="text-xs text-gray-600">Buat akun baru atau login dengan akun yang sudah ada untuk memulai belajar</p>
             </div>
 
-            <div class="bg-white p-8 text-center">
+            <div class="bg-white p-8 text-center md:col-span-2">
                 <div class="w-12 h-12 bg-gray-900 text-white rounded-full flex items-center justify-center mx-auto mb-4 text-xl font-bold">2</div>
                 <h4 class="font-semibold mb-2">Pilih Mata Pelajaran</h4>
                 <p class="text-xs text-gray-600">Pilih mata pelajaran yang ingin dipelajari sesuai kebutuhan Anda</p>
             </div>
 
-            <div class="bg-white p-8 text-center">
+            <div class="bg-white p-8 text-center md:col-span-2">
                 <div class="w-12 h-12 bg-gray-900 text-white rounded-full flex items-center justify-center mx-auto mb-4 text-xl font-bold">3</div>
                 <h4 class="font-semibold mb-2">Pelajari Materi</h4>
                 <p class="text-xs text-gray-600">Akses materi pembelajaran yang lengkap dengan penjelasan yang detail</p>
             </div>
 
-            <div class="bg-white p-8 text-center">
+            <div class="bg-white p-8 text-center md:col-span-2 md:col-start-2">
                 <div class="w-12 h-12 bg-gray-900 text-white rounded-full flex items-center justify-center mx-auto mb-4 text-xl font-bold">4</div>
                 <h4 class="font-semibold mb-2">Kerjakan Kuis</h4>
                 <p class="text-xs text-gray-600">Kerjakan kuis untuk menguji pemahaman Anda terhadap materi</p>
             </div>
 
-            <div class="bg-white p-8 text-center">
+            <div class="bg-white p-8 text-center md:col-span-2">
                 <div class="w-12 h-12 bg-gray-900 text-white rounded-full flex items-center justify-center mx-auto mb-4 text-xl font-bold">5</div>
                 <h4 class="font-semibold mb-2">Lanjut Materi Berikutnya</h4>
                 <p class="text-xs text-gray-600">Lanjut ke materi berikutnya setelah menyelesaikan materi sebelumnya</p>

@@ -102,30 +102,37 @@
 
     <!-- HERO IMAGE -->
     <div class="mt-12">
-        <div class="w-full h-80 bg-gray-800  flex items-center justify-center text-white">
-            <div class="text-center">
-                <p class="text-sm opacity-75">Math illustrations</p>
-                <p class="text-6xl font-bold mt-2">MATH</p>
-            </div>
+        <div class="w-full h-96 bg-gray-800 overflow-hidden">
+            <img src="{{ asset('images/math-hero.jpg') }}" alt="Math Hero" class="w-full h-full object-cover">
         </div>
     </div>
 </section>
 
 <!-- ================= STATISTIK ================= -->
 <section class="max-w-7xl mx-auto px-6 py-20">
-    <div class="grid md:grid-cols-2 gap-16 items-center">
-        <div>
-            <p class="text-sm text-gray-500 mb-3 uppercase tracking-wide">Statistik</p>
-            <h3 class="text-4xl font-bold mb-6 leading-tight">
-                Minat Terhadap Kalkulus di Dunia & Indonesia
-            </h3>
+    <div class="grid md:grid-cols-2 gap-8 md:gap-16 items-stretch">
+        
+        <!-- KIRI -->
+        <div class="flex flex-col justify-between h-full">
+            
+            <!-- TEKS ATAS (sejajar atas card hijau) -->
+            <div>
+                <p class="text-sm text-gray-500 mb-3 uppercase tracking-wide">
+                    Statistik
+                </p>
 
-            <p class="text-gray-600 leading-relaxed mb-10">
-                Pembelajaran kalkulus dasar yang disusun secara bertahap dan terstruktur 
-                membantu meningkatkan minat belajar matematika lanjutan.
-            </p>
+                <h3 class="text-4xl font-bold mb-6 leading-tight">
+                    Minat Terhadap Kalkulus di Dunia & Indonesia
+                </h3>
 
-            <div class="flex gap-16">
+                <p class="text-gray-600 leading-relaxed">
+                    Pembelajaran kalkulus dasar yang disusun secara bertahap dan terstruktur 
+                    membantu meningkatkan minat belajar matematika lanjutan.
+                </p>
+            </div>
+
+            <!-- ANGKA (sejajar bawah card hijau) -->
+            <div class="flex gap-12 md:mt-0">
                 <div>
                     <p class="text-5xl font-bold mb-1">68%</p>
                     <p class="text-sm text-gray-500">Peminat Kalkulus di Dunia</p>
@@ -135,11 +142,14 @@
                     <p class="text-sm text-gray-500">Peminat Kalkulus di Indonesia</p>
                 </div>
             </div>
-        </div>
 
-        <div class="bg-teal-700 h-96"></div>
+        </div>
+        <div class="w-full h-100 bg-gray-800 overflow-hidden">
+            <img src="{{ asset('images/Calc.png') }}" alt="Statistik" class="w-full h-full object-cover">
+        </div>
     </div>
 </section>
+
 
 <!-- ================= MATERI ================= -->
 <section class="max-w-7xl mx-auto px-6 py-20">
@@ -150,7 +160,7 @@
 
     <div class="grid md:grid-cols-3 gap-6">
         <!-- CARD INTEGRAL -->
-        <div class="relative overflow-hidden h-96 bg-teal-800">
+        <div class="relative overflow-hidden h-96 bg-teal-800 transform transition-all duration-300 ease-out hover:-translate-y-3 hover:shadow-2xl">
             <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-6">
                 <div class="text-white">
                     <h4 class="font-bold text-xl mb-1">Integral</h4>
@@ -160,7 +170,7 @@
         </div>
 
         <!-- CARD TURUNAN -->
-        <div class="relative overflow-hidden h-96 bg-gray-900">
+        <div class="relative overflow-hidden h-96 bg-gray-900 transform transition-all duration-300 ease-out hover:-translate-y-3 hover:shadow-2xl">
             <div class="absolute inset-0 flex items-center justify-center text-white text-xs opacity-30">
                 <div class="transform rotate-12">∫ f(x)dx = F(x) + C</div>
             </div>
@@ -173,7 +183,7 @@
         </div>
 
         <!-- CARD LIMIT -->
-        <div class="relative overflow-hidden h-96 bg-teal-900">
+        <div class="relative overflow-hidden h-96 bg-teal-900 transform transition-all duration-300 ease-out hover:-translate-y-3 hover:shadow-2xl">
             <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex items-end p-6">
                 <div class="text-white">
                     <h4 class="font-bold text-xl mb-1">Limit</h4>
@@ -251,32 +261,32 @@
             </h3>
         </div>
 
-        <div class="grid md:grid-cols-5 gap-4">
-            <div class="bg-white p-8 text-center">
+        <div class="grid grid-cols-1 md:grid-cols-6 gap-4">
+            <div class="bg-white p-8 text-center md:col-span-2">
                 <div class="w-12 h-12 bg-gray-900 text-white rounded-full flex items-center justify-center mx-auto mb-4 text-xl font-bold">1</div>
                 <h4 class="font-semibold mb-2">Daftar atau Masuk</h4>
                 <p class="text-xs text-gray-600">Buat akun baru atau masuk ke akun yang sudah ada</p>
             </div>
 
-            <div class="bg-white p-8 text-center">
+            <div class="bg-white p-8 text-center md:col-span-2">
                 <div class="w-12 h-12 bg-gray-900 text-white rounded-full flex items-center justify-center mx-auto mb-4 text-xl font-bold">2</div>
                 <h4 class="font-semibold mb-2">Pilih Materi Pelajaran</h4>
                 <p class="text-xs text-gray-600">Tentukan topik yang ingin dipelajari sesuai kebutuhan</p>
             </div>
 
-            <div class="bg-white p-8 text-center">
+            <div class="bg-white p-8 text-center md:col-span-2">
                 <div class="w-12 h-12 bg-gray-900 text-white rounded-full flex items-center justify-center mx-auto mb-4 text-xl font-bold">3</div>
                 <h4 class="font-semibold mb-2">Pelajari Materi</h4>
                 <p class="text-xs text-gray-600">Pahami konsep dengan penjelasan lengkap dan contoh</p>
             </div>
 
-            <div class="bg-white p-8 text-center">
+            <div class="bg-white p-8 text-center md:col-span-2 md:col-start-2">
                 <div class="w-12 h-12 bg-gray-900 text-white rounded-full flex items-center justify-center mx-auto mb-4 text-xl font-bold">4</div>
                 <h4 class="font-semibold mb-2">Kerjakan Kuis</h4>
                 <p class="text-xs text-gray-600">Uji pemahaman dengan mengerjakan soal latihan</p>
             </div>
 
-            <div class="bg-white p-8 text-center">
+            <div class="bg-white p-8 text-center md:col-span-2">
                 <div class="w-12 h-12 bg-gray-900 text-white rounded-full flex items-center justify-center mx-auto mb-4 text-xl font-bold">5</div>
                 <h4 class="font-semibold mb-2">Lanjut ke Materi Berikutnya</h4>
                 <p class="text-xs text-gray-600">Buka level baru setelah menyelesaikan kuis</p>
