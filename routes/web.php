@@ -7,12 +7,22 @@ use App\Http\Controllers\KuisController;
 
 /*
 |--------------------------------------------------------------------------
-| Landing Page (Public)
+| Public Pages
 |--------------------------------------------------------------------------
 */
+
+// Landing umum (home)
 Route::get('/', function () {
     return view('landing');
 });
+
+// Landing Materi
+Route::get('/materi/matematika', [MateriController::class, 'landingMatematika'])
+     ->name('materi.matematika');
+
+Route::get('/materi/ppkn', [MateriController::class, 'landingPpkn'])
+     ->name('materi.ppkn');
+
 
 /*
 |--------------------------------------------------------------------------
@@ -22,7 +32,6 @@ Route::get('/', function () {
 Route::middleware(['auth'])->group(function () {
 
     Route::get('/dashboard', function () {
-        // proteksi: admin tidak boleh masuk dashboard user
         if (auth()->user()->role === 'admin') {
             abort(403);
         }
@@ -30,12 +39,19 @@ Route::middleware(['auth'])->group(function () {
         return view('dashboard');
     })->name('dashboard');
 
-    Route::get('/materi', [MateriController::class, 'index']);
-    Route::get('/materi/{materi}', [MateriController::class, 'show']);
+    // Materi detail (SETELAH LOGIN)
+    Route::get('/materi', [MateriController::class, 'index'])
+        ->name('materi.index');
 
-    Route::get('/kuis', [KuisController::class, 'index']);
-    Route::get('/kuis/{kuis}', [KuisController::class, 'show']);
+    Route::get('/materi/{materi}', [MateriController::class, 'show'])
+        ->name('materi.show');
+
+    // Kuis
+    Route::get('/kuis', [KuisController::class, 'index'])
+        ->name('kuis.index');
+
+    Route::get('/kuis/{kuis}', [KuisController::class, 'show'])
+        ->name('kuis.show');
 });
-
 
 require __DIR__.'/auth.php';

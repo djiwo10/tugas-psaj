@@ -14,13 +14,36 @@
     <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
         <h1 class="text-lg font-bold tracking-wider">CALCERA</h1>
 
-        <nav class="hidden md:flex gap-8 text-sm text-gray-700">
+        <nav class="hidden md:flex gap-8 text-sm text-gray-700 items-center">
             <a href="#" class="hover:text-black">Beranda</a>
             <a href="#" class="hover:text-black">Tentang</a>
             <a href="#" class="hover:text-black">Layanan</a>
-            <a href="#" class="hover:text-black">Materi</a>
-        </nav>
 
+            <!-- DROPDOWN CLICK -->
+            <div class="relative">
+                <button id="materiBtn"
+                    class="hover:text-black flex items-center gap-1 focus:outline-none">
+                    Materi
+                    <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                              d="M19 9l-7 7-7-7" />
+                    </svg>
+                </button>
+
+                <div id="materiDropdown"
+                     class="absolute mt-2 w-40 bg-white border shadow-md hidden z-50">
+                    <a href="{{ route('materi.show', 'matematika') }}"
+                       class="block px-4 py-2 text-sm hover:bg-gray-100">
+                        Matematika
+                    </a>
+
+                    <a href="{{ route('materi.show', 'ppkn') }}"
+                       class="block px-4 py-2 text-sm hover:bg-gray-100">
+                        PPKN
+                    </a>
+                </div>
+            </div>
+        </nav>
         <div class="flex items-center gap-4">
     @auth
         <span class="text-sm text-gray-600">
@@ -305,6 +328,21 @@
         </div>
     </div>
 </footer>
+
+<!-- ================= SCRIPT DROPDOWN ================= -->
+<script>
+    const btn = document.getElementById('materiBtn');
+    const dropdown = document.getElementById('materiDropdown');
+
+    btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        dropdown.classList.toggle('hidden');
+    });
+
+    document.addEventListener('click', () => {
+        dropdown.classList.add('hidden');
+    });
+</script>
 
 </body>
 </html>
